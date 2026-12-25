@@ -69,6 +69,28 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cepr-european-summer-symposium-in-international-macroeconomics-essim-20
+ 27@conference-tracker
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: CEPR European Summer Symposium in International Macroecon
+ omics (ESSIM)
+DESCRIPTION:Submission deadline. Cut-off: 18:00 GMT. Conference: 26 May 202
+ 7 to 28 May 2027\, Tarragona\, Spain. Date read on the organiser's page on
+  24 Dec 2026. Call: https://cepr.org/events/34th-cepr-european-summer-symp
+ osium-international-macroeconomics-essim
+URL:https://cepr.org/events/34th-cepr-european-summer-symposium-internation
+ al-macroeconomics-essim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: CEPR European Summer Symposium in Internati
+ onal Macroeconomics (ESSIM)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:joint-bis-boe-ecb-and-imf-spillover-conference-2027@conference-tracker
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -466,6 +488,25 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:kiel-cepr-monetary-policy-conference-2027@conference-tracker
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 3rd Kiel-CEPR Monetary Policy Conference
+DESCRIPTION:Submission deadline. Conference: 12 May 2027 to 13 May 2027\, B
+ erlin\, Germany. Date read on the organiser's page on 24 Dec 2026. Call: h
+ ttps://cepr.org/events/3rd-kiel-cepr-monetary-policy-conference-monetary-p
+ olicy-age-geopolitics
+URL:https://cepr.org/events/3rd-kiel-cepr-monetary-policy-conference-moneta
+ ry-policy-age-geopolitics
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: 3rd Kiel-CEPR Monetary Policy Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dynare-conference-2027@conference-tracker
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -575,6 +616,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: Global Finance Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luiss-cepr-finance-workshop-2027@conference-tracker
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Luiss-CEPR Finance Workshop
+DESCRIPTION:Submission deadline. Cut-off: 21:00 Central European time. Conf
+ erence: 27 May 2027 to 28 May 2027\, Rome\, Italy. Date read on the organi
+ ser's page on 24 Dec 2026. Call: https://cepr.org/events/luiss-cepr-financ
+ e-workshop-2027
+URL:https://cepr.org/events/luiss-cepr-finance-workshop-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Luiss-CEPR Finance Workshop
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -770,6 +829,25 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: Princeton Conference on Asset Demand System
  s
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lse-kiel-cepr-conference-on-defence-economics-2027@conference-tracker
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: LSE-Kiel-CEPR Conference on Defence Economics
+DESCRIPTION:Submission deadline. Conference: 22 Apr 2027 to 23 Apr 2027\, L
+ ondon\, United Kingdom. Date read on the organiser's page on 24 Dec 2026. 
+ Call: https://cepr.org/events/lse-kiel-cepr-conference-defence-economics-2
+ 027
+URL:https://cepr.org/events/lse-kiel-cepr-conference-defence-economics-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: LSE-Kiel-CEPR Conference on Defence Economi
+ cs
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
