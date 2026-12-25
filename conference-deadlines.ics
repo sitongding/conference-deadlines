@@ -1,0 +1,878 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Conference tracker//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Conference deadlines
+BEGIN:VEVENT
+UID:university-of-toronto-asset-pricing-and-investments-workshop-2027@confe
+ rence-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: University of Toronto Asset Pricing and Investments Works
+ hop
+DESCRIPTION:Submission deadline. Conference: 8 May 2027\, Toronto\, Canada.
+  Date read on the organiser's page on 25 Dec 2026. Call: https://www.rotma
+ n.utoronto.ca/faculty-and-research/research-centres/finhub/university-of-t
+ oronto-asset-pricing-and-investments-workshop-2027/
+URL:https://www.rotman.utoronto.ca/faculty-and-research/research-centres/fi
+ nhub/university-of-toronto-asset-pricing-and-investments-workshop-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: University of Toronto Asset Pricing and Inv
+ estments Workshop
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bis-workshop-banking-regulation-and-market-based-finance-2027@conferenc
+ e-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: BIS workshop: Banking regulation and market-based finance
+DESCRIPTION:Submission deadline. Conference: 26 May 2027 to 27 May 2027\, B
+ asel\, Switzerland. Date read on the organiser's page on 25 Dec 2026. Call
+ : https://www.bis.org/events/20270526-call-papers-banking-regulation-and-m
+ arket-based-finance-interconnectedness-risk-migration-and
+URL:https://www.bis.org/events/20270526-call-papers-banking-regulation-and-
+ market-based-finance-interconnectedness-risk-migration-and
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: BIS workshop: Banking regulation and market
+ -based finance
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wfeclear-the-wfe-s-clearing-and-derivatives-conference-2027@conference-
+ tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: WFEClear: the WFE's Clearing and Derivatives Conference
+DESCRIPTION:Submission deadline. Conference: 27 Apr 2027 to 29 Apr 2027\, A
+ lmaty\, Kazakhstan. Date read on the organiser's page on 25 Dec 2026. Call
+ : https://www.world-exchanges.org/news/articles/wfe-invites-paper-submissi
+ ons-wfeclear-2027-almaty-kazakhstan
+URL:https://www.world-exchanges.org/news/articles/wfe-invites-paper-submiss
+ ions-wfeclear-2027-almaty-kazakhstan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: WFEClear: the WFE's Clearing and Derivative
+ s Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-bis-boe-ecb-and-imf-spillover-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Joint BIS\, BoE\, ECB and IMF Spillover Conference
+DESCRIPTION:Submission deadline. Conference: 27 Apr 2027 to 28 Apr 2027\, L
+ ondon\, United Kingdom. Date read on the organiser's page on 25 Dec 2026. 
+ Call: https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-an
+ d-imf-11th-spillover-conference
+URL:https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-and-i
+ mf-11th-spillover-conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Joint BIS\, BoE\, ECB and IMF Spillover Con
+ ference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esade-spring-workshop-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Esade Spring Workshop (with the Swiss Finance Institute)
+DESCRIPTION:Submission deadline. Conference: 27 May 2027 to 28 May 2027\, B
+ arcelona\, Spain. Date read on the organiser's page on 25 Dec 2026. Call: 
+ https://www.esade.edu/faculty-research/en/group-research-economics-finance
+ /events/spring-workshop-2027
+URL:https://www.esade.edu/faculty-research/en/group-research-economics-fina
+ nce/events/spring-workshop-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Esade Spring Workshop (with the Swiss Finan
+ ce Institute)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-monetary-economics-program-meeting-spring-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: NBER Monetary Economics Program Meeting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 5 Mar 2027. Date read on the organiser's page on 25 Dec 2026. Call: http
+ s://www.nber.org/conferences/monetary-economics-program-meeting-spring-202
+ 7
+URL:https://www.nber.org/conferences/monetary-economics-program-meeting-spr
+ ing-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Monetary Economics Program Meeting (Sp
+ ring)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abfer-annual-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: ABFER Annual Conference
+DESCRIPTION:Submission deadline. Conference: 24 May 2027 to 27 May 2027\, S
+ ingapore\, Singapore. Date read on the organiser's page on 25 Dec 2026. Ca
+ ll: https://abfer.org/55-hidden-event-page/450-accfp2027
+URL:https://abfer.org/55-hidden-event-page/450-accfp2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: ABFER Annual Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:banque-de-france-and-skema-workshop-on-geopolitical-fragmentation-and-m
+ ilitary-buildup-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Banque de France and SKEMA Workshop on Geopolitical Fragm
+ entation and Military Buildup
+DESCRIPTION:Submission deadline. Conference: 22 Mar 2027\, Paris\, France. 
+ Date read on the organiser's page on 25 Dec 2026. Call: https://www.banque
+ -france.fr/en/events/macroeconomic-implications-geopolitical-fragmentation
+ -and-military-buildup
+URL:https://www.banque-france.fr/en/events/macroeconomic-implications-geopo
+ litical-fragmentation-and-military-buildup
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Banque de France and SKEMA Workshop on Geop
+ olitical Fragmentation and Military Buildup
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesbank-danmarks-nationalbank-and-norges-bank-spring-conference-2027
+ @conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Bundesbank\, Danmarks Nationalbank and Norges Bank Spring
+  Conference
+DESCRIPTION:Submission deadline. Conference: 3 Jun 2027 to 4 Jun 2027\, Elt
+ ville am Rhein\, Germany. Date read on the organiser's page on 25 Dec 2026
+ . Call: https://www.bundesbank.de/en/bundesbank/research/conferences
+URL:https://www.bundesbank.de/en/bundesbank/research/conferences
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Bundesbank\, Danmarks Nationalbank and Norg
+ es Bank Spring Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finance-conference-isenberg-school-of-management-umass-amherst-2027@con
+ ference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Finance Conference\, Isenberg School of Management UMass 
+ Amherst
+DESCRIPTION:Submission deadline. Conference: 6 May 2027 to 7 May 2027\, Amh
+ erst\, MA. Date read on the organiser's page on 25 Dec 2026. Call: https:/
+ /general-umass.nbsstore.net/finance-conference-call-for-papers
+URL:https://general-umass.nbsstore.net/finance-conference-call-for-papers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Finance Conference\, Isenberg School of Man
+ agement UMass Amherst
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:international-conference-on-sovereign-bond-markets-2027@conference-trac
+ ker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: International Conference on Sovereign Bond Markets
+DESCRIPTION:Submission deadline. Conference: 7 Jun 2027 to 8 Jun 2027\, Mad
+ rid\, Spain. Date read on the organiser's page on 25 Dec 2026. Call: https
+ ://www.bundesbank.de/en/bundesbank/research/conferences/13th-international
+ -conference-on-sovereign-bond-markets-1016866
+URL:https://www.bundesbank.de/en/bundesbank/research/conferences/13th-inter
+ national-conference-on-sovereign-bond-markets-1016866
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: International Conference on Sovereign Bond 
+ Markets
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-connecticut-finance-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: University of Connecticut Finance Conference
+DESCRIPTION:Submission deadline. Conference: 14 May 2027\, Storrs\, CT. Dat
+ e read on the organiser's page on 25 Dec 2026. Call: https://finance.busin
+ ess.uconn.edu/finance-conference/
+URL:https://finance.business.uconn.edu/finance-conference/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: University of Connecticut Finance Conferenc
+ e
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econdat-spring-meeting-bank-of-england-and-partners-2027@conference-tra
+ cker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: ECONDAT Spring Meeting (Bank of England and partners)
+DESCRIPTION:Submission deadline. Date read on the organiser's page on 25 De
+ c 2026. Call: https://www.bankofengland.co.uk/events/2027/may/econdat-spri
+ ng-2027-economics-with-nontraditional-data-and-analytical-tools
+URL:https://www.bankofengland.co.uk/events/2027/may/econdat-spring-2027-eco
+ nomics-with-nontraditional-data-and-analytical-tools
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: ECONDAT Spring Meeting (Bank of England and
+  partners)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:res-2027@conference-tracker
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Royal Economic Society (RES) Annual Conference
+DESCRIPTION:Submission deadline. Cut-off: 23:55 GMT. Conference: 28 Jun 202
+ 7 to 30 Jun 2027\, Reading\, UK. Date read on the organiser's page on 23 N
+ ov 2026. Call: https://res.org.uk/event-listing/res2027/
+URL:https://res.org.uk/event-listing/res2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Royal Economic Society (RES) Annual Confere
+ nce
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bank-of-russia-research-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Bank of Russia Research Conference
+DESCRIPTION:Submission deadline. Conference: 24 May 2027 to 25 May 2027\, M
+ oscow\, Russia. Date read on the organiser's page on 25 Dec 2026. Call: ht
+ tps://www.cbr.ru/StaticHtml/File/41186/conference_24-25_05_2027.pdf
+URL:https://www.cbr.ru/StaticHtml/File/41186/conference_24-25_05_2027.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Bank of Russia Research Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-european-central-bank-and-bank-of-canada-conference-2027@conferen
+ ce-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Joint European Central Bank and Bank of Canada Conference
+DESCRIPTION:Submission deadline. Conference: 4 May 2027 to 5 May 2027\, Fra
+ nkfurt\, Germany. Date read on the organiser's page on 25 Dec 2026. Call: 
+ https://cepr.org/events/call-papers-11th-joint-european-central-bank-and-b
+ ank-canada-conference
+URL:https://cepr.org/events/call-papers-11th-joint-european-central-bank-an
+ d-bank-canada-conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Joint European Central Bank and Bank of Can
+ ada Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-international-finance-and-macroeconomics-program-meeting-spring-20
+ 27@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: NBER International Finance and Macroeconomics Program Mee
+ ting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 23:59 Eastern time. Conference: 1
+ 9 Mar 2027\, San Francisco\, United States. Date read on the organiser's p
+ age on 25 Dec 2026. Call: https://www.nber.org/conferences/international-f
+ inance-and-macroeconomics-program-meeting-spring-2027
+URL:https://www.nber.org/conferences/international-finance-and-macroeconomi
+ cs-program-meeting-spring-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER International Finance and Macroeconomi
+ cs Program Meeting (Spring)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bank-of-japan-conference-on-the-economics-of-payments-2027@conference-t
+ racker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Conference on the Economics of Payments (hosted by a diff
+ erent central bank each year)
+DESCRIPTION:Submission deadline. Conference: 2 Jun 2027 to 3 Jun 2027\, Zur
+ ich\, Switzerland. Date read on the organiser's page on 25 Dec 2026. Call:
+  https://www.snb.ch/en/services-events/events/scientific-conferences/other
+ _academic_conferences/sem_2027_06_02
+URL:https://www.snb.ch/en/services-events/events/scientific-conferences/oth
+ er_academic_conferences/sem_2027_06_02
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Conference on the Economics of Payments (ho
+ sted by a different central bank each year)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:snb-cif-conference-on-cryptoassets-and-financial-innovation-2027@confer
+ ence-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: SNB-CIF Conference on Cryptoassets and Financial Innovati
+ on
+DESCRIPTION:Submission deadline. Conference: 4 Jun 2027\, Zurich\, Switzerl
+ and. Date read on the organiser's page on 25 Dec 2026. Call: https://www.s
+ nb.ch/en/services-events/events/scientific-conferences/snb_cif_conference/
+ sem_2027_06_04
+URL:https://www.snb.ch/en/services-events/events/scientific-conferences/snb
+ _cif_conference/sem_2027_06_04
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: SNB-CIF Conference on Cryptoassets and Fina
+ ncial Innovation
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sofie-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: SoFiE Annual Conference (Society for Financial Econometri
+ cs)
+DESCRIPTION:Submission deadline. Conference: 15 Jun 2027 to 18 Jun 2027\, M
+ ontreal\, Canada. Date read on the organiser's page on 25 Dec 2026. Call: 
+ https://easychair.org/cfp/SoFiE2027 Submit: https://easychair.org/conferen
+ ces/?conf=sofie2027
+URL:https://easychair.org/cfp/SoFiE2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: SoFiE Annual Conference (Society for Financ
+ ial Econometrics)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-chinese-economy-working-group-meeting-spring-2027@conference-track
+ er
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Deadline: NBER Chinese Economy Working Group Meeting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 1 Apr 2027 to 2 Apr 2027. Date read on the organiser's page on 25 Dec 20
+ 26. Call: https://www.nber.org/conferences/chinese-economy-working-group-m
+ eeting-spring-2027
+URL:https://www.nber.org/conferences/chinese-economy-working-group-meeting-
+ spring-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Chinese Economy Working Group Meeting 
+ (Spring)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesbank-women-in-research-wire-annual-workshop-2027@conference-track
+ er
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Bundesbank Women in Research (WIRE) Annual Workshop
+DESCRIPTION:Submission deadline. Conference: 19 May 2027\, Eltville am Rhei
+ n\, Germany. Date read on the organiser's page on 25 Dec 2026. Call: https
+ ://www.bundesbank.de/en/bundesbank/research/conferences
+URL:https://www.bundesbank.de/en/bundesbank/research/conferences
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Bundesbank Women in Research (WIRE) Annual 
+ Workshop
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:st-andrews-workshop-in-macroeconomics-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: St Andrews Workshop in Macroeconomics
+DESCRIPTION:Submission deadline. Conference: 20 May 2027 to 21 May 2027\, S
+ t Andrews\, United Kingdom. Date read on the organiser's page on 25 Dec 20
+ 26. Call: https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/
+URL:https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: St Andrews Workshop in Macroeconomics
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dynare-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Dynare Conference
+DESCRIPTION:Submission deadline. Conference: 12 May 2027 to 14 May 2027\, L
+ ondon\, United Kingdom. Date read on the organiser's page on 25 Dec 2026. 
+ Call: https://www.bankofengland.co.uk/events/2027/may/dynare-conference Su
+ bmit: https://dynare.org/conference2027
+URL:https://www.bankofengland.co.uk/events/2027/may/dynare-conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Dynare Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecb-conference-25-years-of-euro-cash-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: ECB conference: 25 years of euro cash
+DESCRIPTION:Submission deadline. Date read on the organiser's page on 25 De
+ c 2026. Call: https://www.ecb.europa.eu/press/conferences/html/index.en.ht
+ ml
+URL:https://www.ecb.europa.eu/press/conferences/html/index.en.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: ECB conference: 25 years of euro cash
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:snb-ecb-workshop-on-international-macroeconomics-and-finance-2027@confe
+ rence-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: SNB-ECB Workshop on International Macroeconomics and Fina
+ nce
+DESCRIPTION:Submission deadline. Conference: 2 Jul 2027\, Zurich\, Switzerl
+ and. Date read on the organiser's page on 25 Dec 2026. Call: https://www.e
+ cb.europa.eu/press/conferences/html/20270702_workshop_on_intl_macroeconomi
+ cs_and_finance.en.html
+URL:https://www.ecb.europa.eu/press/conferences/html/20270702_workshop_on_i
+ ntl_macroeconomics_and_finance.en.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: SNB-ECB Workshop on International Macroecon
+ omics and Finance
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econometric-society-north-american-summer-meeting-2027@conference-track
+ er
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Econometric Society North American Summer Meeting
+DESCRIPTION:Submission deadline. Conference: 10 Jun 2027 to 13 Jun 2027\, B
+ altimore\, MD\, United States. Date read on the organiser's page on 25 Dec
+  2026. Call: https://www.econometricsociety.org/regional-activities/schedu
+ le/2027/06/10/2027-North-American-Summer-Meeting-Baltimore-MD
+URL:https://www.econometricsociety.org/regional-activities/schedule/2027/06
+ /10/2027-North-American-Summer-Meeting-Baltimore-MD
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Econometric Society North American Summer M
+ eeting
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efa-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: European Finance Association (EFA) Annual Meeting
+DESCRIPTION:Submission deadline. Conference: 18 Aug 2027 to 21 Aug 2027\, A
+ arhus\, Denmark. Date read on the organiser's page on 25 Dec 2026. Call: h
+ ttps://www.european-finance.org/annual-meeting
+URL:https://www.european-finance.org/annual-meeting
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: European Finance Association (EFA) Annual M
+ eeting
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:global-finance-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Global Finance Conference
+DESCRIPTION:Submission deadline. Conference: 14 Jun 2027 to 16 Jun 2027\, M
+ exico City\, Mexico. Date read on the organiser's page on 25 Dec 2026. Cal
+ l: https://glofin.org/
+URL:https://glofin.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Global Finance Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-macro-workshop-trinity-college-dublin-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Women in Macro Workshop (Trinity College Dublin)
+DESCRIPTION:Submission deadline. Date read on the organiser's page on 25 De
+ c 2026. Call: https://www.tcd.ie/economics/news-and-events/events/call-for
+ -papers-3rd-women-in-macro-workshop/
+URL:https://www.tcd.ie/economics/news-and-events/events/call-for-papers-3rd
+ -women-in-macro-workshop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Women in Macro Workshop (Trinity College Du
+ blin)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:international-finance-society-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deadline: International Finance Society Conference
+DESCRIPTION:Submission deadline. Conference: 14 Jun 2027 to 16 Jun 2027\, H
+ ong Kong\, China. Date read on the organiser's page on 25 Dec 2026. Call: 
+ https://cepr.org/events/call-papers-2027-international-finance-society-con
+ ference
+URL:https://cepr.org/events/call-papers-2027-international-finance-society-
+ conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: International Finance Society Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-conference-on-compensation-of-top-executives-determinants-and-cons
+ equences-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deadline: NBER Conference on Compensation of Top Executives: Determ
+ inants and Consequences
+DESCRIPTION:Submission deadline. Conference: 22 Jun 2027\, Cambridge\, MA. 
+ Date read on the organiser's page on 25 Dec 2026. Call: https://conference
+ .nber.org/confsubmit/backend/cfp?id=ECBs27
+URL:https://conference.nber.org/confsubmit/backend/cfp?id=ECBs27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Conference on Compensation of Top Exec
+ utives: Determinants and Consequences
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-asset-pricing-program-meeting-spring-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: NBER Asset Pricing Program Meeting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 9 Apr 2027. Date read on the organiser's page on 25 Dec 2026. Call: http
+ s://www.nber.org/conferences/asset-pricing-program-meeting-spring-2027
+URL:https://www.nber.org/conferences/asset-pricing-program-meeting-spring-2
+ 027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Asset Pricing Program Meeting (Spring)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-behavioral-finance-working-group-meeting-spring-2027@conference-tr
+ acker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: NBER Behavioral Finance Working Group Meeting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 10 Apr 2027. Date read on the organiser's page on 25 Dec 2026. Call: htt
+ ps://www.nber.org/conferences/behavioral-finance-working-group-meeting-spr
+ ing-2027
+URL:https://www.nber.org/conferences/behavioral-finance-working-group-meeti
+ ng-spring-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Behavioral Finance Working Group Meeti
+ ng (Spring)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-corporate-finance-program-meeting-spring-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: NBER Corporate Finance Program Meeting (Spring)
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 9 Apr 2027. Date read on the organiser's page on 25 Dec 2026. Call: http
+ s://www.nber.org/conferences/corporate-finance-program-meeting-spring-2027
+URL:https://www.nber.org/conferences/corporate-finance-program-meeting-spri
+ ng-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Corporate Finance Program Meeting (Spr
+ ing)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-new-developments-in-long-term-asset-management-2027@conference-tra
+ cker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: NBER New Developments in Long-Term Asset Management
+DESCRIPTION:Submission deadline. Cut-off: 11:59 pm Eastern time. Conference
+ : 10 Apr 2027. Date read on the organiser's page on 25 Dec 2026. Call: htt
+ ps://www.nber.org/conferences/new-developments-long-term-asset-management-
+ spring-2027
+URL:https://www.nber.org/conferences/new-developments-long-term-asset-manag
+ ement-spring-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER New Developments in Long-Term Asset Ma
+ nagement
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:emerging-markets-group-european-bank-of-reconstruction-and-development-
+ workshop-on-the-drivers-of-growth-in-the-century-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: Emerging Markets Group - European Bank of Reconstruction 
+ and Development Workshop on "the Drivers of Growth in the Century"
+DESCRIPTION:Submission deadline. Conference: 9 Jun 2027 to 10 Jun 2027\, Lo
+ ndon\, United Kingdom. Date read on the organiser's page on 25 Dec 2026. C
+ all: https://cityunilondon.eu.qualtrics.com/jfe/form/SV_3h3UPgbdd9TSOqO
+URL:https://cityunilondon.eu.qualtrics.com/jfe/form/SV_3h3UPgbdd9TSOqO
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Emerging Markets Group - European Bank of R
+ econstruction and Development Workshop on "the Drivers of Growth in the Ce
+ ntury"
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nber-economic-analysis-of-regulation-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Deadline: NBER Economic Analysis of Regulation
+DESCRIPTION:Submission deadline. Conference: 7 May 2027. Date read on the o
+ rganiser's page on 25 Dec 2026. Call: https://www.nber.org/conferences/eco
+ nomic-analysis-regulation-spring-2027
+URL:https://www.nber.org/conferences/economic-analysis-regulation-spring-20
+ 27
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: NBER Economic Analysis of Regulation
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-conference-on-asset-demand-systems-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Princeton Conference on Asset Demand Systems
+DESCRIPTION:Submission deadline. Conference: 13 May 2027 to 14 May 2027\, P
+ rinceton\, NJ\, United States. Date read on the organiser's page on 25 Dec
+  2026. Call: https://dsap.princeton.edu/ Submit: https://dsap.princeton.ed
+ u/index.php/submissions/
+URL:https://dsap.princeton.edu/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Princeton Conference on Asset Demand System
+ s
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:econometric-society-asia-meeting-east-and-southeast-asia-2027@conferenc
+ e-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Econometric Society Asia Meeting\, East and Southeast Asi
+ a
+DESCRIPTION:Submission deadline. Conference: 3 Aug 2027 to 5 Aug 2027\, Tok
+ yo\, Japan. Date read on the organiser's page on 25 Dec 2026. Call: https:
+ //www.econometricsociety.org/regional-activities/schedule/2027/08/03/2027-
+ Asia-Southeast-Asia-ASIA-MAIN-MEETING
+URL:https://www.econometricsociety.org/regional-activities/schedule/2027/08
+ /03/2027-Asia-Southeast-Asia-ASIA-MAIN-MEETING
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Econometric Society Asia Meeting\, East and
+  Southeast Asia
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:financial-management-association-international-european-conference-2027
+ @conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Financial Management Association International European C
+ onference
+DESCRIPTION:Submission deadline. Conference: 21 Jul 2027 to 23 Jul 2027\, M
+ arseille\, France. Date read on the organiser's page on 25 Dec 2026. Call:
+  https://www.fma.org/2027-european-conference
+URL:https://www.fma.org/2027-european-conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Financial Management Association Internatio
+ nal European Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sed-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: SED Annual Meeting (Society for Economic Dynamics)
+DESCRIPTION:Submission deadline. Conference: 1 Jul 2027 to 3 Jul 2027\, Lis
+ bon\, Portugal. Date read on the organiser's page on 25 Dec 2026. Call: ht
+ tps://economicdynamics.org/ Submit: https://editorialexpress.com/cgi-bin/c
+ onference/conference.cgi?action=login&db_name=SED2027
+URL:https://economicdynamics.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: SED Annual Meeting (Society for Economic Dy
+ namics)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eea-esem-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Deadline: EEA-ESEM Congress
+DESCRIPTION:Submission deadline. Cut-off: 23:59 Pacific time. Conference: 2
+ 3 Aug 2027 to 27 Aug 2027\, Prague\, Czech Republic. Date read on the orga
+ niser's page on 25 Dec 2026. Call: https://www.econometricsociety.org/regi
+ onal-activities/schedule/2027/08/23/2027-European-Summer-Meeting-ESEM
+URL:https://www.econometricsociety.org/regional-activities/schedule/2027/08
+ /23/2027-European-Summer-Meeting-ESEM
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: EEA-ESEM Congress
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adb-amro-seacen-conference-on-energy-shocks-and-fiscal-and-monetary-pol
+ icies-in-emerging-markets-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: ADB-AMRO-SEACEN Conference on Energy Shocks and Fiscal an
+ d Monetary Policies in Emerging Markets
+DESCRIPTION:Submission deadline. Conference: 18 May 2027 to 19 May 2027\, K
+ uala Lumpur\, Malaysia. Date read on the organiser's page on 25 Dec 2026. 
+ Call: https://www.amro-asia.org/wp-content/uploads/2026/11/Call-for-Papers
+ -2027_FINAL.pdf
+URL:https://www.amro-asia.org/wp-content/uploads/2026/11/Call-for-Papers-20
+ 27_FINAL.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: ADB-AMRO-SEACEN Conference on Energy Shocks
+  and Fiscal and Monetary Policies in Emerging Markets
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
