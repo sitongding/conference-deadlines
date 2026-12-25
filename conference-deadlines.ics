@@ -5,6 +5,26 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Conference deadlines
 BEGIN:VEVENT
+UID:international-young-finance-scholars-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: International Young Finance Scholars Conference
+DESCRIPTION:Submission deadline. Conference: 8 Apr 2027 to 9 Apr 2027\, Bri
+ ghton\, United Kingdom. Date read on the organiser's page on 25 Dec 2026. 
+ Call: https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-p
+ aper
+URL:https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-pape
+ r
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: International Young Finance Scholars Confer
+ ence
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:university-of-toronto-asset-pricing-and-investments-workshop-2027@confe
  rence-tracker
 DTSTAMP:20261225T000000Z
@@ -65,6 +85,45 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: WFEClear: the WFE's Clearing and Derivative
  s Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-in-empirical-macroeconomics-liechtenstein-2027@conference-trac
+ ker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Workshop in Empirical Macroeconomics (Liechtenstein)
+DESCRIPTION:Submission deadline. Conference: 18 Mar 2027 to 19 Mar 2027\, V
+ aduz\, Liechtenstein. Date read on the organiser's page on 25 Dec 2026. Ca
+ ll: https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/wor
+ kshop-in-empirical-macroeconomics-2027/ Submit: https://conferences.uibk.a
+ c.at/event/322/
+URL:https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/work
+ shop-in-empirical-macroeconomics-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Workshop in Empirical Macroeconomics (Liech
+ tenstein)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-conference-on-digital-economics-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Deadline: Paris Conference on Digital Economics
+DESCRIPTION:Submission deadline. Conference: 22 Apr 2027 to 23 Apr 2027\, P
+ alaiseau\, France. Date read on the organiser's page on 25 Dec 2026. Call:
+  https://www.digitaleconomics-paris.fr/conference-2027
+URL:https://www.digitaleconomics-paris.fr/conference-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Paris Conference on Digital Economics
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -164,6 +223,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: ABFER Annual Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-economic-development-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Asian Economic Development Conference
+DESCRIPTION:Submission deadline. Cut-off: 23:59 UTC+8. Conference: 1 Jul 20
+ 27 to 2 Jul 2027\, Singapore. Date read on the organiser's page on 25 Dec 
+ 2026. Call: https://adb.eventsair.com/asian-economic-development-conferenc
+ e-2027
+URL:https://adb.eventsair.com/asian-economic-development-conference-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Asian Economic Development Conference
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -289,20 +366,58 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cuhk-conference-frontiers-in-corporate-finance-research-2027@conference
+ -tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: CUHK Conference: Frontiers in Corporate Finance Research
+DESCRIPTION:Submission deadline. Cut-off: Hong Kong time. Conference: 20 Ma
+ r 2027\, Hong Kong\, China. Date read on the organiser's page on 25 Dec 20
+ 26. Call: https://www.cuhk.edu.hk/fin/event/Corporate-Finance-Research2027
+ /Conference.html
+URL:https://www.cuhk.edu.hk/fin/event/Corporate-Finance-Research2027/Confer
+ ence.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: CUHK Conference: Frontiers in Corporate Fin
+ ance Research
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:res-2027@conference-tracker
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline: Royal Economic Society (RES) Annual Conference
 DESCRIPTION:Submission deadline. Cut-off: 23:55 GMT. Conference: 28 Jun 202
- 7 to 30 Jun 2027\, Reading\, UK. Date read on the organiser's page on 23 N
- ov 2026. Call: https://res.org.uk/event-listing/res2027/
+ 7 to 30 Jun 2027\, Reading\, UK. Date read on the organiser's page on 25 D
+ ec 2026. Call: https://res.org.uk/event-listing/res2027/
 URL:https://res.org.uk/event-listing/res2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: Royal Economic Society (RES) Annual Confere
  nce
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saif-annual-research-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: SAIF Annual Research Conference
+DESCRIPTION:Submission deadline. Conference: 21 May 2027 to 22 May 2027\, S
+ hanghai\, China. Date read on the organiser's page on 25 Dec 2026. Call: h
+ ttps://en.saif.sjtu.edu.cn/events/saif_conference.html
+URL:https://en.saif.sjtu.edu.cn/events/saif_conference.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: SAIF Annual Research Conference
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -471,6 +586,25 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:financial-management-association-asia-pacific-conference-2027@conferenc
+ e-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Financial Management Association Asia/Pacific Conference
+DESCRIPTION:Submission deadline. Conference: 7 Jul 2027 to 9 Jul 2027\, Han
+ oi\, Vietnam. Date read on the organiser's page on 25 Dec 2026. Call: http
+ s://www.fma.org/2027-asiapacific-conference
+URL:https://www.fma.org/2027-asiapacific-conference
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Financial Management Association Asia/Pacif
+ ic Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:st-andrews-workshop-in-macroeconomics-2027@conference-tracker
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -581,6 +715,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: Econometric Society North American Summer M
  eeting
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-corporate-governance-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Erasmus Corporate Governance Conference
+DESCRIPTION:Submission deadline. Cut-off: 23:59. Conference: 11 Jun 2027\, 
+ Rotterdam\, Netherlands. Date read on the organiser's page on 25 Dec 2026.
+  Call: https://www.eur.nl/en/ese/events/ecgc
+URL:https://www.eur.nl/en/ese/events/ecgc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Erasmus Corporate Governance Conference
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -833,6 +984,25 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:asianfa-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: Asian Finance Association (AsianFA) Annual Conference
+DESCRIPTION:Submission deadline. Conference: 24 Jun 2027 to 26 Jun 2027\, Y
+ ogyakarta\, Indonesia. Date read on the organiser's page on 25 Dec 2026. C
+ all: https://www.asian-fa.org/ Submit: https://asianfa2027.ifa.or.id/submi
+ ssion
+URL:https://www.asian-fa.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Asian Finance Association (AsianFA) Annual 
+ Conference
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lse-kiel-cepr-conference-on-defence-economics-2027@conference-tracker
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270214
@@ -848,6 +1018,22 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: LSE-Kiel-CEPR Conference on Defence Economi
  cs
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aftn-seminar-amro-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: AFTN Seminar (AMRO)
+DESCRIPTION:Submission deadline. Date read on the organiser's page on 25 De
+ c 2026. Call: https://amro-asia.org/call-for-papers-4th-aftn-seminar
+URL:https://amro-asia.org/call-for-papers-4th-aftn-seminar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: AFTN Seminar (AMRO)
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -913,6 +1099,24 @@ TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:unsw-corporate-finance-workshop-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: UNSW Corporate Finance Workshop
+DESCRIPTION:Submission deadline. Cut-off: 23:59 US Eastern. Conference: 15 
+ Jun 2027 to 16 Jun 2027\, Sydney\, Australia. Date read on the organiser's
+  page on 25 Dec 2026. Call: https://sites.google.com/view/unswcorpfinworks
+ hop/home
+URL:https://sites.google.com/view/unswcorpfinworkshop/home
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: UNSW Corporate Finance Workshop
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eea-esem-2027@conference-tracker
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270223
@@ -928,6 +1132,81 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: EEA-ESEM Congress
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-corporate-finance-theory-symposium-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Deadline: Cambridge Corporate Finance Theory Symposium
+DESCRIPTION:Submission deadline. Conference: 14 Sep 2027 to 15 Sep 2027\, C
+ ambridge\, United Kingdom. Date read on the organiser's page on 25 Dec 202
+ 6. Call: https://www.cerf.cam.ac.uk/events/14th-cambridge-corporate-financ
+ e-theory-symposium-2027/symposium-call-papers-further
+URL:https://www.cerf.cam.ac.uk/events/14th-cambridge-corporate-finance-theo
+ ry-symposium-2027/symposium-call-papers-further
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Cambridge Corporate Finance Theory Symposiu
+ m
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:municipal-finance-conference-brookings-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Municipal Finance Conference (Brookings)
+DESCRIPTION:Submission deadline. Conference: 13 Jul 2027 to 14 Jul 2027\, W
+ ashington\, DC\, United States. Date read on the organiser's page on 25 De
+ c 2026. Call: https://www.surveymonkey.com/r/T5QZTXH Submit: https://www.s
+ urveymonkey.com/r/T5QZTXH
+URL:https://www.surveymonkey.com/r/T5QZTXH
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Municipal Finance Conference (Brookings)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:international-workshop-on-financial-markets-and-nonlinear-dynamics-fmnd
+ -2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: International Workshop on Financial Markets and Nonlinear
+  Dynamics (FMND)
+DESCRIPTION:Submission deadline. Conference: 27 May 2027 to 28 May 2027\, P
+ aris\, France. Date read on the organiser's page on 25 Dec 2026. Call: htt
+ ps://www.fmnd.fr
+URL:https://www.fmnd.fr
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: International Workshop on Financial Markets
+  and Nonlinear Dynamics (FMND)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-finance-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: World Finance Conference
+DESCRIPTION:Submission deadline. Conference: 28 Jul 2027 to 31 Jul 2027\, A
+ thens\, Greece. Date read on the organiser's page on 25 Dec 2026. Call: ht
+ tps://www.world-finance-conference.com/conference.php?id=35
+URL:https://www.world-finance-conference.com/conference.php?id=35
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: World Finance Conference
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
@@ -950,6 +1229,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in 3 days: ADB-AMRO-SEACEN Conference on Energy Shocks
   and Fiscal and Monetary Policies in Emerging Markets
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:modern-finance-conference-2027@conference-tracker
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Deadline: Modern Finance Conference
+DESCRIPTION:Submission deadline. Conference: 9 Sep 2027 to 11 Sep 2027\, Li
+ sbon\, Portugal. Date read on the organiser's page on 25 Dec 2026. Call: h
+ ttps://mf-conference.com/mfc2027/
+URL:https://mf-conference.com/mfc2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 3 days: Modern Finance Conference
 TRIGGER:-P2DT15H
 END:VALARM
 END:VEVENT
