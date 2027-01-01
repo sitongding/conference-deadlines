@@ -5,48 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Conference deadlines
 BEGIN:VEVENT
-UID:international-young-finance-scholars-conference-2027@conference-tracker
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: International Young Finance Scholars Conference
-DESCRIPTION:Submission deadline. Conference: 8 Apr 2027 to 9 Apr 2027\, Bri
- ghton\, United Kingdom. Date read on the organiser's page on 27 Dec 2026. 
- Call: https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-p
- aper
-URL:https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-pape
- r
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in 3 days: International Young Finance Scholars Confer
- ence
-TRIGGER:-P2DT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:university-of-toronto-asset-pricing-and-investments-workshop-2027@confe
- rence-tracker
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: University of Toronto Asset Pricing and Investments Works
- hop
-DESCRIPTION:Submission deadline. Conference: 8 May 2027\, Toronto\, Canada.
-  Date read on the organiser's page on 27 Dec 2026. Call: https://www.rotma
- n.utoronto.ca/faculty-and-research/research-centres/finhub/university-of-t
- oronto-asset-pricing-and-investments-workshop-2027/
-URL:https://www.rotman.utoronto.ca/faculty-and-research/research-centres/fi
- nhub/university-of-toronto-asset-pricing-and-investments-workshop-2027/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in 3 days: University of Toronto Asset Pricing and Inv
- estments Workshop
-TRIGGER:-P2DT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:bis-workshop-banking-regulation-and-market-based-finance-2027@conferenc
  e-tracker
 DTSTAMP:20261225T000000Z
